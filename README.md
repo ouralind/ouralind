@@ -24,11 +24,12 @@
       [Яндекс.Метро](https://github.com/petrova-andm/Yandex.Metro)  
       [API приложения Яндекс.Прилавок](https://github.com/petrova-andm/Yandex.Counter)  
       [Яндекс.Самокат](https://github.com/petrova-andm/Yandex.Samokat)
-      
    </div>
    <div class="textcols-item">
+          
           jljdj
-    </div>
+
+   </div>
 </div>
 
 ### Языки и инструменты 🛠️
