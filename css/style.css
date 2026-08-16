@@ -1,13 +1,330 @@
+/* ——— Reset & base ——— */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #0b0e14;
+  color: #e8edf5;
+  padding: 2rem 1.5rem;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.container {
+  max-width: 1000px;
+  width: 100%;
+  background: #131a24;
+  border-radius: 2rem;
+  padding: 2.5rem 2.8rem 3rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  transition: all 0.2s;
+}
+
+/* ——— Typography ——— */
+h1,
+h2,
+h3 {
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  font-size: 2.4rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.4rem;
+}
+
+h1 span {
+  background: linear-gradient(135deg, #f0b34b, #f7d875);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.subhead {
+  font-size: 1.15rem;
+  font-weight: 400;
+  color: #a0b3cc;
+  margin-bottom: 2rem;
+  border-left: 3px solid #f0b34b;
+  padding-left: 1rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin: 2.2rem 0 1rem 0;
+  color: #f0f4fc;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+h2::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(240, 179, 75, 0.3), transparent);
+}
+
+a {
+  color: #f0b34b;
+  text-decoration: none;
+  transition: color 0.2s, border-color 0.2s;
+  border-bottom: 1px solid transparent;
+}
+
+a:hover {
+  color: #ffd966;
+  border-bottom-color: #f0b34b;
+}
+
+/* ——— Header image ——— */
+.header-img {
+  width: 100%;
+  border-radius: 1.2rem;
+  margin: 1.2rem 0 1.8rem 0;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  display: block;
+  background: #1e2936;
+  min-height: 80px;
+  object-fit: cover;
+}
+
+/* ——— Resume link ——— */
+.resume-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #1e2936;
+  padding: 0.6rem 1.4rem;
+  border-radius: 60px;
+  font-weight: 500;
+  font-size: 0.95rem;
+  border: 1px solid rgba(240, 179, 75, 0.2);
+  transition: background 0.2s, border-color 0.2s;
+  margin: 0.25rem 0 0.5rem 0;
+}
+
+.resume-link:hover {
+  background: #283544;
+  border-color: #f0b34b;
+  border-bottom-color: #f0b34b;
+}
+
+.resume-link::before {
+  content: '📄';
+  font-size: 1.1rem;
+}
+
+/* ——— Two‑column layout ——— */
 .textcols {
-	white-space: nowrap;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin: 1.2rem 0 0.5rem 0;
 }
+
 .textcols-item {
-	white-space: normal;	
-	display: inline-block;
-	width: 48%;
-	vertical-align: top;
-	background: #fff2e1;
+  background: #0f171f;
+  border-radius: 1.2rem;
+  padding: 1.5rem 1.6rem;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  transition: border-color 0.2s;
 }
-.textcols .textcols-item:first-child {
-	margin-right: 4%;
+
+.textcols-item:hover {
+  border-color: rgba(240, 179, 75, 0.15);
+}
+
+.textcols-item strong {
+  display: block;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #f0b34b;
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+}
+
+.textcols-item ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.textcols-item li {
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.textcols-item li a {
+  border-bottom: none;
+  display: inline-block;
+  padding: 0.1rem 0;
+}
+
+.textcols-item li a:hover {
+  border-bottom: 1px solid #f0b34b;
+}
+
+.textcols-item li::before {
+  content: '▹ ';
+  color: #f0b34b;
+  opacity: 0.6;
+}
+
+/* ——— Badges / Tools ——— */
+.badge-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 0.8rem;
+  margin: 0.8rem 0 0.4rem 0;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  background: #0f171f;
+  padding: 0.35rem 1rem 0.35rem 0.9rem;
+  border-radius: 40px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #c8d6e8;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: background 0.2s, border-color 0.2s, transform 0.1s;
+  letter-spacing: 0.01em;
+  gap: 0.5rem;
+}
+
+.badge:hover {
+  background: #1a2633;
+  border-color: rgba(240, 179, 75, 0.2);
+  transform: translateY(-1px);
+}
+
+.badge .icon {
+  font-size: 1.05rem;
+  line-height: 1;
+  opacity: 0.85;
+}
+
+/* ——— Social links ——— */
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem 1.2rem;
+  margin: 1rem 0 0.2rem 0;
+}
+
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #0f171f;
+  padding: 0.45rem 1.2rem 0.45rem 1rem;
+  border-radius: 60px;
+  font-weight: 500;
+  font-size: 0.9rem;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  transition: background 0.2s, border-color 0.2s, transform 0.1s;
+  border-bottom: none;
+}
+
+.social-links a:hover {
+  background: #1a2633;
+  border-color: rgba(240, 179, 75, 0.2);
+  transform: translateY(-2px);
+  border-bottom: none;
+}
+
+.social-links a .emoji {
+  font-size: 1.1rem;
+}
+
+/* ——— Responsive ——— */
+@media (max-width: 720px) {
+  .container {
+    padding: 1.5rem 1.2rem 2rem;
+    border-radius: 1.2rem;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+    flex-wrap: wrap;
+  }
+
+  .textcols {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+
+  .badge-grid {
+    gap: 0.5rem;
+  }
+
+  .badge {
+    font-size: 0.7rem;
+    padding: 0.25rem 0.7rem 0.25rem 0.6rem;
+  }
+
+  .social-links a {
+    font-size: 0.8rem;
+    padding: 0.35rem 0.9rem 0.35rem 0.7rem;
+  }
+
+  .subhead {
+    font-size: 1rem;
+    padding-left: 0.75rem;
+  }
+}
+
+@media (max-width: 430px) {
+  body {
+    padding: 0.8rem 0.6rem;
+  }
+
+  .container {
+    padding: 1.2rem 0.9rem 1.5rem;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  .header-img {
+    min-height: 50px;
+    border-radius: 0.8rem;
+  }
+}
+
+/* ——— Misc ——— */
+.hr-light {
+  border: none;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(240, 179, 75, 0.15), transparent);
+  margin: 0.5rem 0 1.5rem 0;
+}
+
+.emoji-big {
+  font-size: 1.4rem;
+  line-height: 1;
+}
+
+.mt-1 {
+  margin-top: 0.5rem;
+}
+.mb-0 {
+  margin-bottom: 0;
 }
