@@ -18,16 +18,16 @@
 <div class="textcols">
    <div class="textcols-item">
 
-Ручное тестирование
+      Ручное тестирование
 
-[Яндекс.Маршруты](https://github.com/petrova-andm/Yandex.Routes)  
-[Яндекс.Метро](https://github.com/petrova-andm/Yandex.Metro)  
-[API приложения Яндекс.Прилавок](https://github.com/petrova-andm/Yandex.Counter)  
-[Яндекс.Самокат](https://github.com/petrova-andm/Yandex.Samokat)
-
+      [Яндекс.Маршруты](https://github.com/petrova-andm/Yandex.Routes)  
+      [Яндекс.Метро](https://github.com/petrova-andm/Yandex.Metro)  
+      [API приложения Яндекс.Прилавок](https://github.com/petrova-andm/Yandex.Counter)  
+      [Яндекс.Самокат](https://github.com/petrova-andm/Yandex.Samokat)
+      
    </div>
    <div class="textcols-item">
-    jljdj
+          jljdj
     </div>
 </div>
 
