@@ -1,3 +1,10 @@
+<head>
+     <link rel="stylesheet" href="css/style.css">
+</head>
+
+
+<body>
+
 ## Привет 👋
 
 ![Header](https://github.com/petrova-andm/petrova-andm/blob/main/assets/header.png)
@@ -8,10 +15,21 @@
 [Ссылка на мое резюме](https://docs.google.com/document/d/1uZNJr1xS22KUBisil9LazVzVdQ3fzjcRPjdd8WSHhFw/edit#)
 
 ### Портфолио 📁
+<div class="textcols">
+   <div class="textcols-item">
+
+Ручное тестирование
+
 [Яндекс.Маршруты](https://github.com/petrova-andm/Yandex.Routes)  
 [Яндекс.Метро](https://github.com/petrova-andm/Yandex.Metro)  
 [API приложения Яндекс.Прилавок](https://github.com/petrova-andm/Yandex.Counter)  
 [Яндекс.Самокат](https://github.com/petrova-andm/Yandex.Samokat)
+
+   </div>
+   <div class="textcols-item">
+    jljdj
+    </div>
+</div>
 
 ### Языки и инструменты 🛠️
 ![DevTools](https://img.shields.io/badge/-DevTools-090909?style=for-the-badge&logo=googlechrome)
@@ -32,3 +50,5 @@
 ### Связь со мной 📞
 [![Telegram](https://img.shields.io/badge/-telegram-090909?style=for-the-badge&logo=telegram)](https://t.me/ouralind)
 [![LinkedIn](https://img.shields.io/badge/-linkedin-090909?style=for-the-badge&logo=linkedin)]()
+
+</body>
