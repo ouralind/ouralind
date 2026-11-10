@@ -2,10 +2,34 @@
 
 ![Header](https://github.com/petrova-andm/petrova-andm/blob/main/assets/header.png?raw=true)
 
-## Я инженер по тестированию 🐞
+## QA Engineer | Manual Testing 🐞
+
+Инженер по тестированию с опытом коммерческой работы более 4 лет.
+
+Тестирую веб- и мобильные приложения, REST API, интеграции и пользовательские сценарии. Имею опыт работы с платёжными системами, банковскими сервисами и базами данных.
+
+Интересуюсь развитием в направлении автоматизации тестирования.
+
+---
 
 ### 📄 Моё резюме
-[Ссылка на моё резюме](https://docs.google.com/document/d/1uZNJr1xS22KUBisil9LazVzVdQ3fzjcRPjdd8WSHhFw/edit#)
+
+[Посмотреть резюме](https://drive.google.com/file/d/1GyEr1ne0GTSiK1VnTO29Rk08Df9ivLPZ/view?usp=drive_link)
+[Посмотреть резюме на HH](https://hh.ru/resume/8d6ffccdff11315c280039ed1f6944545a4f45?hhtmFrom=profile)
+
+---
+
+## 🔍 Направления тестирования
+
+- Функциональное и регрессионное тестирование
+- Тестирование веб-приложений
+- Тестирование мобильных приложений (iOS / Android)
+- Тестирование REST API
+- Интеграционное тестирование
+- Тестирование пользовательских интерфейсов
+- Проверка данных в базах данных
+- Тестирование платёжных сценариев
+- Тестирование ИИ чат-бота
 
 ---
 
@@ -20,6 +44,26 @@
         <li><a href="https://github.com/petrova-andm/Yandex.Metro" target="_blank">Яндекс.Метро</a></li>
         <li><a href="https://github.com/petrova-andm/Yandex.Counter" target="_blank">API Яндекс.Прилавок</a></li>
         <li><a href="https://github.com/petrova-andm/Yandex.Samokat" target="_blank">Яндекс.Самокат</a></li>
+      </ul>
+    </td>
+    <td valign="top" width="50%">
+      <strong>💼 Коммерческий опыт</strong>
+      <ul>
+        <li>
+          <strong>Benefitty</strong><br>
+          <sub>Fintech · Web · Mobile · API</sub><br>
+          <a href="https://github.com/petrova-andm/Commercial-QA-Experience/tree/main/Benefitty">Подробнее о проекте →</a>
+        </li>
+        <li>
+          <strong>PuzzlePoint</strong><br>
+          <sub>Mobile · Tropicmania</sub><br>
+          <a href="https://github.com/petrova-andm/Commercial-QA-Experience/tree/main/PuzzlePoint">Подробнее о проекте →</a>
+        </li>
+        <li>
+          <strong>Ancor</strong><br>
+          <sub>Yandex · Web Testing</sub><br>
+          <a href="https://github.com/petrova-andm/Commercial-QA-Experience/tree/main/Ancor">Подробнее о проекте →</a>
+        </li>
       </ul>
     </td>
     <td valign="top" width="50%">
@@ -58,7 +102,7 @@
 ## 📞 Связь со мной
 
 [![Telegram](https://img.shields.io/badge/-Telegram-090909?style=for-the-badge&logo=telegram)](https://t.me/ouralind)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-090909?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/ваш-профиль)   <!-- Замените ссылку -->
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-090909?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/ваш-профиль)  <!-- Замените ссылку -->
 
 ---
 
