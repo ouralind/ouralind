@@ -52,17 +52,17 @@
         <li>
           <strong>Benefitty</strong><br>
           <sub>Fintech · Web · Mobile · API</sub><br>
-          <a href="https://github.com/petrova-andm/Commercial-QA-Experience/tree/main/Benefitty">Подробнее о проекте →</a>
+          <a href="https://github.com/ouralind/BenefittY">Подробнее о проекте →</a>
         </li>
         <li>
           <strong>PuzzlePoint</strong><br>
           <sub>Mobile · Tropicmania</sub><br>
-          <a href="https://github.com/petrova-andm/Commercial-QA-Experience/tree/main/PuzzlePoint">Подробнее о проекте →</a>
+          <a href="https://github.com/ouralind/PuzzlePoint">Подробнее о проекте →</a>
         </li>
         <li>
           <strong>Ancor</strong><br>
           <sub>Yandex · Web Testing</sub><br>
-          <a href="https://github.com/petrova-andm/Commercial-QA-Experience/tree/main/Ancor">Подробнее о проекте →</a>
+          <a href="https://github.com/ouralind/Ancor">Подробнее о проекте →</a>
         </li>
       </ul>
     </td>
