@@ -40,6 +40,8 @@
     <td valign="top" width="50%">
       <strong>🖐️ Ручное тестирование</strong>
       <ul>
+        <li><a href="https://github.com/ouralind/order_import_testing" target="_blank">Импорт заказов в интернет-магазине</a></li>
+        <li><a href="https://github.com/ouralind/pet_store.git="_blank">Swagger Petstore</a></li>
         <li><a href="https://github.com/petrova-andm/Yandex.Routes" target="_blank">Яндекс.Маршруты</a></li>
         <li><a href="https://github.com/petrova-andm/Yandex.Metro" target="_blank">Яндекс.Метро</a></li>
         <li><a href="https://github.com/petrova-andm/Yandex.Counter" target="_blank">API Яндекс.Прилавок</a></li>
